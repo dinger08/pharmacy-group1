@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+/* Design tokens: change the palette here, in one place. */
+:root {
+  --upsa-blue-900: #0a1f4d; /* headers, sidebar */
+  --upsa-blue-700: #123a8c; /* primary buttons, links */
+  --upsa-blue-100: #e7eefb; /* tints, selected states */
+  --upsa-gold-500: #e8b10e; /* accents, highlights, rules */
+  --upsa-gold-100: #fdf4d6; /* soft gold backgrounds */
+  --rx-red: #c62828; /* Rx badge, errors */
+  --otc-green: #2e7d32; /* OTC badge, success */
+  --warn-amber: #b26a00; /* low stock */
+  --ink: #1a1f2b;
+  --muted: #5b6475;
+  --surface: #ffffff;
+  --bg: #f6f8fc;
+}
+
+@theme inline {
+  --color-upsa-blue-900: var(--upsa-blue-900);
+  --color-upsa-blue-700: var(--upsa-blue-700);
+  --color-upsa-blue-100: var(--upsa-blue-100);
+  --color-upsa-gold-500: var(--upsa-gold-500);
+  --color-upsa-gold-100: var(--upsa-gold-100);
+  --color-rx-red: var(--rx-red);
+  --color-otc-green: var(--otc-green);
+  --color-warn-amber: var(--warn-amber);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-bg: var(--bg);
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+}
+
+html {
+  font-size: 16px;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+}
+
+/* Gold focus ring with a dark inner ring so it is visible on white and gold surfaces. */
+:focus-visible {
+  outline: 3px solid var(--upsa-gold-500);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--upsa-blue-900);
+  border-radius: 0.375rem;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Route-change focus target: no visible ring on the whole main region. */
+main:focus,
+main:focus-visible {
+  outline: none;
+  box-shadow: none;
+}

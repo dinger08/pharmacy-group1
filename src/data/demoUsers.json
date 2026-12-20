@@ -1,0 +1,5 @@
+[
+  { "id": "u-pharmacist", "role": "pharmacist", "name": "Pharm. Akosua Mensah", "email": "pharmacist@group1.demo", "phone": "0201234567", "createdAt": "2026-09-01T08:00:00.000Z" },
+  { "id": "u-kwame", "role": "customer", "name": "Kwame Asante", "email": "kwame@group1.demo", "phone": "0241234589", "createdAt": "2026-10-05T12:00:00.000Z" },
+  { "id": "u-ama", "role": "customer", "name": "Ama Owusu", "email": "ama@group1.demo", "phone": "0551234567", "createdAt": "2026-11-12T15:30:00.000Z" }
+]

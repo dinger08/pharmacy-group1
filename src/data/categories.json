@@ -1,0 +1,10 @@
+[
+  { "id": "pain-fever", "name": "Pain & Fever", "icon": "Thermometer" },
+  { "id": "cold-flu", "name": "Cold, Cough & Flu", "icon": "Wind" },
+  { "id": "malaria", "name": "Malaria", "icon": "Bug" },
+  { "id": "antibiotics", "name": "Antibiotics & Anti-infectives", "icon": "ShieldPlus" },
+  { "id": "digestive", "name": "Digestive Health", "icon": "Apple" },
+  { "id": "vitamins", "name": "Vitamins & Supplements", "icon": "Citrus" },
+  { "id": "chronic-care", "name": "Chronic Care: Blood Pressure & Diabetes", "icon": "HeartPulse" },
+  { "id": "first-aid", "name": "First Aid & Personal Care", "icon": "Bandage" }
+]

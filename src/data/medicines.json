@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "panadol-500",
+    "brandName": "Panadol",
+    "genericName": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "packSize": "24 tablets",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 1800,
+    "stock": 120,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-03-31",
+    "manufacturer": "Haleon",
+    "uses": [
+      "Relief of mild to moderate pain such as headache, toothache and period pain",
+      "Reduces fever"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Side effects are rare at normal doses",
+      "Allergic skin rash (rare)"
+    ],
+    "warnings": [
+      "Do not take with other paracetamol-containing products",
+      "Overdose can cause serious liver damage",
+      "Ask a pharmacist if you have liver or kidney problems"
+    ],
+    "symptomTags": [
+      "headache",
+      "fever",
+      "body pain",
+      "toothache"
+    ],
+    "alternativeIds": [
+      "mg-paracetamol-500"
+    ],
+    "active": true
+  },
+  {
+    "id": "mg-paracetamol-500",
+    "brandName": "M&G Paracetamol",
+    "genericName": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "packSize": "20 tablets",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 600,
+    "stock": 200,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-01-31",
+    "manufacturer": "M&G Pharmaceuticals",
+    "uses": [
+      "Relief of mild to moderate pain",
+      "Reduces fever"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Side effects are rare at normal doses"
+    ],
+    "warnings": [
+      "Do not take with other paracetamol-containing products",
+      "Overdose can cause serious liver damage"
+    ],
+    "symptomTags": [
+      "headache",
+      "fever",
+      "body pain"
+    ],
+    "alternativeIds": [
+      "panadol-500"
+    ],
+    "active": true
+  },
+  {
+    "id": "panadol-extra",
+    "brandName": "Panadol Extra",
+    "genericName": "Paracetamol + Caffeine",
+    "strength": "500 mg / 65 mg",
+    "form": "tablet",
+    "packSize": "24 tablets",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 2400,
+    "stock": 4,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-11-30",
+    "manufacturer": "Haleon",
+    "uses": [
+      "Relief of headache, migraine and muscle pain"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Difficulty sleeping",
+      "Restlessness from caffeine"
+    ],
+    "warnings": [
+      "Avoid too much tea, coffee or energy drinks while taking",
+      "Do not take with other paracetamol-containing products"
+    ],
+    "symptomTags": [
+      "headache",
+      "migraine",
+      "muscle pain"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "brufen-400",
+    "brandName": "Brufen",
+    "genericName": "Ibuprofen",
+    "strength": "400 mg",
+    "form": "tablet",
+    "packSize": "30 tablets",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 2800,
+    "stock": 60,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-02-29",
+    "manufacturer": "Abbott",
+    "uses": [
+      "Relief of pain and inflammation",
+      "Reduces fever",
+      "Period pain"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Stomach upset or indigestion",
+      "Nausea",
+      "Dizziness"
+    ],
+    "warnings": [
+      "Take with or after food",
+      "Not suitable for people with stomach ulcers or some kidney problems",
+      "Ask a pharmacist if you are pregnant or have asthma"
+    ],
+    "symptomTags": [
+      "pain",
+      "fever",
+      "inflammation",
+      "period pain"
+    ],
+    "alternativeIds": [
+      "letap-ibuprofen-400"
+    ],
+    "active": true
+  },
+  {
+    "id": "letap-ibuprofen-400",
+    "brandName": "Letap Ibuprofen",
+    "genericName": "Ibuprofen",
+    "strength": "400 mg",
+    "form": "tablet",
+    "packSize": "24 tablets",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 1200,
+    "stock": 80,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-12-31",
+    "manufacturer": "Letap Pharmaceuticals",
+    "uses": [
+      "Relief of pain and inflammation",
+      "Reduces fever"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Stomach upset",
+      "Nausea"
+    ],
+    "warnings": [
+      "Take with or after food",
+      "Not suitable for people with stomach ulcers"
+    ],
+    "symptomTags": [
+      "pain",
+      "fever",
+      "inflammation"
+    ],
+    "alternativeIds": [
+      "brufen-400"
+    ],
+    "active": true
+  },
+  {
+    "id": "voltaren-emulgel",
+    "brandName": "Voltaren Emulgel",
+    "genericName": "Diclofenac diethylammonium",
+    "strength": "1%",
+    "form": "cream",
+    "packSize": "50 g tube",
+    "categoryId": "pain-fever",
+    "requiresPrescription": false,
+    "pricePesewas": 6500,
+    "stock": 35,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-04-30",
+    "manufacturer": "Haleon",
+    "uses": [
+      "Local relief of muscle and joint pain",
+      "Sprains and strains"
+    ],
+    "dosageGuide": "Apply to the affected area as directed on the pack or by your pharmacist.",
+    "sideEffects": [
+      "Skin redness or itching where applied"
+    ],
+    "warnings": [
+      "For external use only",
+      "Do not apply to broken skin",
+      "Wash hands after use"
+    ],
+    "symptomTags": [
+      "joint pain",
+      "back pain",
+      "sprain",
+      "muscle pain"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "benylin-chesty",
+    "brandName": "Benylin Chesty Cough",
+    "genericName": "Guaifenesin",
+    "strength": "100 mg / 5 ml",
+    "form": "syrup",
+    "packSize": "100 ml bottle",
+    "categoryId": "cold-flu",
+    "requiresPrescription": false,
+    "pricePesewas": 4500,
+    "stock": 40,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Kenvue",
+    "uses": [
+      "Relief of chesty, productive coughs"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Nausea",
+      "Stomach upset"
+    ],
+    "warnings": [
+      "Ask a pharmacist before giving to children under 12",
+      "See a doctor if the cough lasts more than 2 weeks"
+    ],
+    "symptomTags": [
+      "cough",
+      "chesty cough",
+      "catarrh"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "coldrilif",
+    "brandName": "Coldrilif",
+    "genericName": "Paracetamol + Chlorphenamine + Phenylephrine",
+    "strength": "500 mg / 2 mg / 5 mg",
+    "form": "tablet",
+    "packSize": "10 tablets",
+    "categoryId": "cold-flu",
+    "requiresPrescription": false,
+    "pricePesewas": 800,
+    "stock": 150,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-09-30",
+    "manufacturer": "Letap Pharmaceuticals",
+    "uses": [
+      "Relief of cold and flu symptoms: blocked nose, sneezing, headache and fever"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Drowsiness",
+      "Dry mouth"
+    ],
+    "warnings": [
+      "May cause drowsiness: do not drive",
+      "Do not take with other paracetamol-containing products",
+      "Ask a pharmacist if you have high blood pressure"
+    ],
+    "symptomTags": [
+      "cold",
+      "flu",
+      "catarrh",
+      "sneezing",
+      "fever"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "vicks-vaporub",
+    "brandName": "Vicks VapoRub",
+    "genericName": "Camphor + Menthol + Eucalyptus oil",
+    "strength": "50 g",
+    "form": "ointment",
+    "packSize": "50 g jar",
+    "categoryId": "cold-flu",
+    "requiresPrescription": false,
+    "pricePesewas": 3500,
+    "stock": 70,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Procter & Gamble",
+    "uses": [
+      "Relief of blocked nose and cough from colds"
+    ],
+    "dosageGuide": "Apply to the affected area as directed on the pack or by your pharmacist.",
+    "sideEffects": [
+      "Skin irritation (rare)"
+    ],
+    "warnings": [
+      "For external use only",
+      "Do not use on children under 2 years",
+      "Keep away from eyes and nostrils"
+    ],
+    "symptomTags": [
+      "blocked nose",
+      "cough",
+      "cold"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "strepsils-original",
+    "brandName": "Strepsils Original",
+    "genericName": "Amylmetacresol + Dichlorobenzyl alcohol",
+    "strength": "0.6 mg / 1.2 mg",
+    "form": "tablet",
+    "packSize": "24 lozenges",
+    "categoryId": "cold-flu",
+    "requiresPrescription": false,
+    "pricePesewas": 3000,
+    "stock": 6,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-10-31",
+    "manufacturer": "Reckitt",
+    "uses": [
+      "Soothing relief of sore throat"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Mouth or tongue irritation (rare)"
+    ],
+    "warnings": [
+      "Not suitable for children under 6 years",
+      "See a doctor if a sore throat lasts more than 3 days"
+    ],
+    "symptomTags": [
+      "sore throat",
+      "cough"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "zyrtec-10",
+    "brandName": "Zyrtec",
+    "genericName": "Cetirizine",
+    "strength": "10 mg",
+    "form": "tablet",
+    "packSize": "14 tablets",
+    "categoryId": "cold-flu",
+    "requiresPrescription": false,
+    "pricePesewas": 2500,
+    "stock": 45,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-05-31",
+    "manufacturer": "Kenvue",
+    "uses": [
+      "Relief of hay fever and allergy symptoms",
+      "Itchy skin rash (hives)"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Drowsiness in some people",
+      "Dry mouth",
+      "Headache"
+    ],
+    "warnings": [
+      "Avoid alcohol",
+      "May cause drowsiness in some people"
+    ],
+    "symptomTags": [
+      "allergy",
+      "sneezing",
+      "runny nose",
+      "itching"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "coartem-20-120",
+    "brandName": "Coartem",
+    "genericName": "Artemether + Lumefantrine",
+    "strength": "20 mg / 120 mg",
+    "form": "tablet",
+    "packSize": "24 tablets",
+    "categoryId": "malaria",
+    "requiresPrescription": true,
+    "pricePesewas": 7500,
+    "stock": 30,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-02-29",
+    "manufacturer": "Novartis",
+    "uses": [
+      "Treatment of uncomplicated malaria"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Headache",
+      "Dizziness",
+      "Loss of appetite",
+      "Tiredness"
+    ],
+    "warnings": [
+      "Take with food or milk",
+      "Complete the full course",
+      "Seek urgent care if symptoms get worse"
+    ],
+    "symptomTags": [
+      "malaria",
+      "fever",
+      "chills"
+    ],
+    "alternativeIds": [
+      "lonart-20-120"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "lonart-20-120",
+    "brandName": "Lonart",
+    "genericName": "Artemether + Lumefantrine",
+    "strength": "20 mg / 120 mg",
+    "form": "tablet",
+    "packSize": "24 tablets",
+    "categoryId": "malaria",
+    "requiresPrescription": true,
+    "pricePesewas": 3500,
+    "stock": 45,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-12-31",
+    "manufacturer": "Bliss GVS Pharma",
+    "uses": [
+      "Treatment of uncomplicated malaria"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Headache",
+      "Dizziness",
+      "Loss of appetite"
+    ],
+    "warnings": [
+      "Take with food or milk",
+      "Complete the full course"
+    ],
+    "symptomTags": [
+      "malaria",
+      "fever",
+      "chills"
+    ],
+    "alternativeIds": [
+      "coartem-20-120"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "mosquito-repellent",
+    "brandName": "Mosquito Shield Lotion",
+    "genericName": "DEET",
+    "strength": "20%",
+    "form": "cream",
+    "packSize": "100 ml",
+    "categoryId": "malaria",
+    "requiresPrescription": false,
+    "pricePesewas": 2200,
+    "stock": 55,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Helps prevent mosquito bites"
+    ],
+    "dosageGuide": "Apply to the affected area as directed on the pack or by your pharmacist.",
+    "sideEffects": [
+      "Skin irritation (rare)"
+    ],
+    "warnings": [
+      "For external use only",
+      "Do not apply to cuts or broken skin",
+      "Ask a pharmacist before using on young children"
+    ],
+    "symptomTags": [
+      "mosquito bites",
+      "malaria prevention"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "malaria-self-test",
+    "brandName": "Malaria Self-Test Kit",
+    "genericName": "Malaria rapid diagnostic test",
+    "strength": "1 test",
+    "form": "device",
+    "packSize": "1 kit",
+    "categoryId": "malaria",
+    "requiresPrescription": false,
+    "pricePesewas": 3000,
+    "stock": 25,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Diagnostics",
+    "uses": [
+      "Home screening for malaria from a finger-prick blood sample"
+    ],
+    "dosageGuide": "Use as described in the manufacturer's instructions.",
+    "sideEffects": [],
+    "warnings": [
+      "A negative result does not rule out malaria: see a health worker if you feel unwell",
+      "Single use only"
+    ],
+    "symptomTags": [
+      "malaria",
+      "fever",
+      "test"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "amoxil-500",
+    "brandName": "Amoxil",
+    "genericName": "Amoxicillin",
+    "strength": "500 mg",
+    "form": "capsule",
+    "packSize": "21 capsules",
+    "categoryId": "antibiotics",
+    "requiresPrescription": true,
+    "pricePesewas": 4500,
+    "stock": 40,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-11-30",
+    "manufacturer": "GSK",
+    "uses": [
+      "Treatment of bacterial infections such as chest, ear and throat infections"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Skin rash"
+    ],
+    "warnings": [
+      "Do not take if you are allergic to penicillin",
+      "Complete the full course",
+      "Antibiotics do not work for colds or flu"
+    ],
+    "symptomTags": [
+      "bacterial infection",
+      "chest infection",
+      "ear infection"
+    ],
+    "alternativeIds": [
+      "letap-amoxicillin-500"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "letap-amoxicillin-500",
+    "brandName": "Letap Amoxicillin",
+    "genericName": "Amoxicillin",
+    "strength": "500 mg",
+    "form": "capsule",
+    "packSize": "21 capsules",
+    "categoryId": "antibiotics",
+    "requiresPrescription": true,
+    "pricePesewas": 1800,
+    "stock": 60,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-10-31",
+    "manufacturer": "Letap Pharmaceuticals",
+    "uses": [
+      "Treatment of bacterial infections"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Skin rash"
+    ],
+    "warnings": [
+      "Do not take if you are allergic to penicillin",
+      "Complete the full course"
+    ],
+    "symptomTags": [
+      "bacterial infection",
+      "chest infection"
+    ],
+    "alternativeIds": [
+      "amoxil-500"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "augmentin-625",
+    "brandName": "Augmentin",
+    "genericName": "Amoxicillin + Clavulanic acid",
+    "strength": "500 mg / 125 mg",
+    "form": "tablet",
+    "packSize": "14 tablets",
+    "categoryId": "antibiotics",
+    "requiresPrescription": true,
+    "pricePesewas": 12000,
+    "stock": 3,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-01-31",
+    "manufacturer": "GSK",
+    "uses": [
+      "Treatment of bacterial infections"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Diarrhoea",
+      "Nausea",
+      "Thrush"
+    ],
+    "warnings": [
+      "Do not take if you are allergic to penicillin",
+      "Take at the start of a meal",
+      "Complete the full course"
+    ],
+    "symptomTags": [
+      "bacterial infection",
+      "sinus infection"
+    ],
+    "alternativeIds": [],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "flagyl-400",
+    "brandName": "Flagyl",
+    "genericName": "Metronidazole",
+    "strength": "400 mg",
+    "form": "tablet",
+    "packSize": "21 tablets",
+    "categoryId": "antibiotics",
+    "requiresPrescription": true,
+    "pricePesewas": 2000,
+    "stock": 50,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-08-31",
+    "manufacturer": "Sanofi",
+    "uses": [
+      "Treatment of certain bacterial and parasitic infections"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Metallic taste",
+      "Nausea",
+      "Dark urine"
+    ],
+    "warnings": [
+      "Do not drink alcohol during the course and for 48 hours after",
+      "Complete the full course"
+    ],
+    "symptomTags": [
+      "infection",
+      "dental infection",
+      "stomach infection"
+    ],
+    "alternativeIds": [],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "ors-sachets",
+    "brandName": "ORS",
+    "genericName": "Oral Rehydration Salts",
+    "strength": "20.5 g",
+    "form": "sachet",
+    "packSize": "10 sachets",
+    "categoryId": "digestive",
+    "requiresPrescription": false,
+    "pricePesewas": 1000,
+    "stock": 90,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Replaces fluids and salts lost through diarrhoea or vomiting"
+    ],
+    "dosageGuide": "Adults and children: as directed on the pack or by your pharmacist. Ask a pharmacist before giving to young children.",
+    "sideEffects": [
+      "Mild vomiting if drunk too quickly"
+    ],
+    "warnings": [
+      "Mix with the exact amount of clean water stated on the pack",
+      "Seek medical help if diarrhoea is bloody or lasts more than 2 days"
+    ],
+    "symptomTags": [
+      "diarrhoea",
+      "dehydration",
+      "vomiting"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "gaviscon-liquid",
+    "brandName": "Gaviscon Liquid",
+    "genericName": "Sodium alginate + Sodium bicarbonate + Calcium carbonate",
+    "strength": "200 ml",
+    "form": "suspension",
+    "packSize": "200 ml bottle",
+    "categoryId": "digestive",
+    "requiresPrescription": false,
+    "pricePesewas": 5500,
+    "stock": 5,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-07-31",
+    "manufacturer": "Reckitt",
+    "uses": [
+      "Relief of heartburn and indigestion"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Bloating (rare)"
+    ],
+    "warnings": [
+      "Shake well before use",
+      "Contains sodium: ask a pharmacist if you are on a low-salt diet"
+    ],
+    "symptomTags": [
+      "heartburn",
+      "indigestion",
+      "acid reflux"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "mag-trisilicate",
+    "brandName": "Magnesium Trisilicate Mixture",
+    "genericName": "Magnesium trisilicate",
+    "strength": "200 ml",
+    "form": "suspension",
+    "packSize": "200 ml bottle",
+    "categoryId": "digestive",
+    "requiresPrescription": false,
+    "pricePesewas": 1200,
+    "stock": 40,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Relief of indigestion and stomach acid"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Diarrhoea"
+    ],
+    "warnings": [
+      "Shake well before use",
+      "Ask a pharmacist if you have kidney problems"
+    ],
+    "symptomTags": [
+      "indigestion",
+      "heartburn",
+      "stomach ache"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "imodium-2",
+    "brandName": "Imodium",
+    "genericName": "Loperamide",
+    "strength": "2 mg",
+    "form": "capsule",
+    "packSize": "6 capsules",
+    "categoryId": "digestive",
+    "requiresPrescription": false,
+    "pricePesewas": 2500,
+    "stock": 0,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-03-31",
+    "manufacturer": "Kenvue",
+    "uses": [
+      "Short-term relief of sudden diarrhoea"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Constipation",
+      "Stomach cramps"
+    ],
+    "warnings": [
+      "Not for children under 12 without advice",
+      "Do not use if you have a fever or bloody stools",
+      "Drink plenty of fluids"
+    ],
+    "symptomTags": [
+      "diarrhoea",
+      "loose stools"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "buscopan-10",
+    "brandName": "Buscopan",
+    "genericName": "Hyoscine butylbromide",
+    "strength": "10 mg",
+    "form": "tablet",
+    "packSize": "20 tablets",
+    "categoryId": "digestive",
+    "requiresPrescription": false,
+    "pricePesewas": 4000,
+    "stock": 35,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-02-29",
+    "manufacturer": "Sanofi",
+    "uses": [
+      "Relief of stomach cramps and period cramps"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: as directed on the pack or by your pharmacist. Do not take more than the stated dose.",
+    "sideEffects": [
+      "Dry mouth",
+      "Fast heartbeat"
+    ],
+    "warnings": [
+      "Ask a pharmacist if you have glaucoma or heart problems"
+    ],
+    "symptomTags": [
+      "stomach cramps",
+      "period pain",
+      "stomach ache"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "vitamin-c-1000",
+    "brandName": "Vitamin C Effervescent",
+    "genericName": "Ascorbic acid",
+    "strength": "1000 mg",
+    "form": "tablet",
+    "packSize": "10 effervescent tablets",
+    "categoryId": "vitamins",
+    "requiresPrescription": false,
+    "pricePesewas": 2000,
+    "stock": 80,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Vitamin C supplement",
+      "Supports normal immune function"
+    ],
+    "dosageGuide": "Adults: as directed on the pack. Dissolve in a glass of water.",
+    "sideEffects": [
+      "Stomach upset at high doses"
+    ],
+    "warnings": [
+      "Do not exceed the stated dose",
+      "Food supplements should not replace a balanced diet"
+    ],
+    "symptomTags": [
+      "immunity",
+      "cold",
+      "tiredness"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "centrum-adults",
+    "brandName": "Centrum Adults",
+    "genericName": "Multivitamin & Minerals",
+    "strength": "30 tablets",
+    "form": "tablet",
+    "packSize": "30 tablets",
+    "categoryId": "vitamins",
+    "requiresPrescription": false,
+    "pricePesewas": 12000,
+    "stock": 25,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-05-31",
+    "manufacturer": "Haleon",
+    "uses": [
+      "Daily multivitamin and mineral supplement"
+    ],
+    "dosageGuide": "Adults: as directed on the pack, with food.",
+    "sideEffects": [
+      "Mild stomach upset"
+    ],
+    "warnings": [
+      "Do not exceed the stated dose",
+      "Keep out of reach of children (contains iron)"
+    ],
+    "symptomTags": [
+      "tiredness",
+      "immunity",
+      "vitamins"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "zinc-20",
+    "brandName": "Zinc Tablets",
+    "genericName": "Zinc sulphate",
+    "strength": "20 mg",
+    "form": "tablet",
+    "packSize": "10 dispersible tablets",
+    "categoryId": "vitamins",
+    "requiresPrescription": false,
+    "pricePesewas": 1000,
+    "stock": 60,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Zinc supplement",
+      "Used alongside ORS for childhood diarrhoea"
+    ],
+    "dosageGuide": "Adults and children: as directed on the pack or by your pharmacist. Ask a pharmacist before giving to young children.",
+    "sideEffects": [
+      "Nausea",
+      "Metallic taste"
+    ],
+    "warnings": [
+      "Take as directed",
+      "Ask a pharmacist before giving to infants"
+    ],
+    "symptomTags": [
+      "diarrhoea",
+      "immunity"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "seven-seas-cod-liver",
+    "brandName": "Seven Seas Cod Liver Oil",
+    "genericName": "Omega-3 fish oil + Vitamins A & D",
+    "strength": "60 capsules",
+    "form": "capsule",
+    "packSize": "60 capsules",
+    "categoryId": "vitamins",
+    "requiresPrescription": false,
+    "pricePesewas": 9000,
+    "stock": 0,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-12-31",
+    "manufacturer": "Seven Seas",
+    "uses": [
+      "Omega-3 supplement for heart, joints and brain"
+    ],
+    "dosageGuide": "Adults: as directed on the pack, with food.",
+    "sideEffects": [
+      "Fishy aftertaste",
+      "Mild stomach upset"
+    ],
+    "warnings": [
+      "Ask a pharmacist if you are pregnant (contains vitamin A)"
+    ],
+    "symptomTags": [
+      "joint pain",
+      "omega 3",
+      "vitamins"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "folic-acid-5",
+    "brandName": "Folic Acid",
+    "genericName": "Folic acid",
+    "strength": "5 mg",
+    "form": "tablet",
+    "packSize": "28 tablets",
+    "categoryId": "vitamins",
+    "requiresPrescription": false,
+    "pricePesewas": 500,
+    "stock": 100,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Folic acid supplement",
+      "Commonly used before and during early pregnancy"
+    ],
+    "dosageGuide": "As directed on the pack or by your pharmacist or doctor.",
+    "sideEffects": [
+      "Side effects are rare"
+    ],
+    "warnings": [
+      "Ask a pharmacist which strength is right for you"
+    ],
+    "symptomTags": [
+      "pregnancy",
+      "anaemia",
+      "vitamins"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "glucophage-500",
+    "brandName": "Glucophage",
+    "genericName": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "packSize": "30 tablets",
+    "categoryId": "chronic-care",
+    "requiresPrescription": true,
+    "pricePesewas": 3500,
+    "stock": 40,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-04-30",
+    "manufacturer": "Merck",
+    "uses": [
+      "Treatment of type 2 diabetes"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea",
+      "Metallic taste"
+    ],
+    "warnings": [
+      "Take with or after meals",
+      "Tell your doctor about kidney problems",
+      "Do not stop taking without medical advice"
+    ],
+    "symptomTags": [
+      "diabetes",
+      "blood sugar"
+    ],
+    "alternativeIds": [
+      "ec-metformin-500"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 3
+  },
+  {
+    "id": "ec-metformin-500",
+    "brandName": "Ernest Chemists Metformin",
+    "genericName": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "packSize": "28 tablets",
+    "categoryId": "chronic-care",
+    "requiresPrescription": true,
+    "pricePesewas": 1500,
+    "stock": 70,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-09-30",
+    "manufacturer": "Ernest Chemists",
+    "uses": [
+      "Treatment of type 2 diabetes"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Nausea",
+      "Diarrhoea"
+    ],
+    "warnings": [
+      "Take with or after meals",
+      "Do not stop taking without medical advice"
+    ],
+    "symptomTags": [
+      "diabetes",
+      "blood sugar"
+    ],
+    "alternativeIds": [
+      "glucophage-500"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 3
+  },
+  {
+    "id": "norvasc-5",
+    "brandName": "Norvasc",
+    "genericName": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet",
+    "packSize": "30 tablets",
+    "categoryId": "chronic-care",
+    "requiresPrescription": true,
+    "pricePesewas": 8500,
+    "stock": 20,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-01-31",
+    "manufacturer": "Viatris",
+    "uses": [
+      "Treatment of high blood pressure",
+      "Prevention of angina"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Ankle swelling",
+      "Flushing",
+      "Headache"
+    ],
+    "warnings": [
+      "Do not stop taking without medical advice",
+      "Avoid large amounts of grapefruit juice"
+    ],
+    "symptomTags": [
+      "high blood pressure",
+      "hypertension"
+    ],
+    "alternativeIds": [
+      "amlodipine-5"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 3
+  },
+  {
+    "id": "amlodipine-5",
+    "brandName": "Amlodipine (Generic)",
+    "genericName": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet",
+    "packSize": "28 tablets",
+    "categoryId": "chronic-care",
+    "requiresPrescription": true,
+    "pricePesewas": 2000,
+    "stock": 55,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-11-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Treatment of high blood pressure"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Ankle swelling",
+      "Flushing",
+      "Headache"
+    ],
+    "warnings": [
+      "Do not stop taking without medical advice"
+    ],
+    "symptomTags": [
+      "high blood pressure",
+      "hypertension"
+    ],
+    "alternativeIds": [
+      "norvasc-5"
+    ],
+    "active": true,
+    "maxQtyPerOrder": 3
+  },
+  {
+    "id": "lisinopril-10",
+    "brandName": "Lisinopril",
+    "genericName": "Lisinopril",
+    "strength": "10 mg",
+    "form": "tablet",
+    "packSize": "28 tablets",
+    "categoryId": "chronic-care",
+    "requiresPrescription": true,
+    "pricePesewas": 3000,
+    "stock": 8,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-10-31",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Treatment of high blood pressure",
+      "Heart failure"
+    ],
+    "dosageGuide": "Take exactly as prescribed by your doctor. Read the patient information leaflet before use.",
+    "sideEffects": [
+      "Dry cough",
+      "Dizziness"
+    ],
+    "warnings": [
+      "Not for use in pregnancy",
+      "Do not stop taking without medical advice"
+    ],
+    "symptomTags": [
+      "high blood pressure",
+      "hypertension",
+      "heart failure"
+    ],
+    "alternativeIds": [],
+    "active": true,
+    "maxQtyPerOrder": 3
+  },
+  {
+    "id": "savlon-cream",
+    "brandName": "Savlon Antiseptic Cream",
+    "genericName": "Cetrimide + Chlorhexidine",
+    "strength": "30 g",
+    "form": "cream",
+    "packSize": "30 g tube",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 1800,
+    "stock": 65,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Demo Pharma Ltd",
+    "uses": [
+      "Helps prevent infection in minor cuts, grazes and burns"
+    ],
+    "dosageGuide": "Apply to the affected area as directed on the pack or by your pharmacist.",
+    "sideEffects": [
+      "Skin irritation (rare)"
+    ],
+    "warnings": [
+      "For external use only",
+      "See a doctor for deep or large wounds"
+    ],
+    "symptomTags": [
+      "cuts",
+      "wounds",
+      "burns",
+      "antiseptic"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "elastoplast-fabric",
+    "brandName": "Elastoplast Fabric Plasters",
+    "genericName": "Adhesive plasters",
+    "strength": "Assorted",
+    "form": "device",
+    "packSize": "20 strips",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 1500,
+    "stock": 90,
+    "lowStockThreshold": 10,
+    "expiryDate": "2028-06-30",
+    "manufacturer": "Beiersdorf",
+    "uses": [
+      "Covers and protects minor cuts and grazes"
+    ],
+    "dosageGuide": "Use as described in the manufacturer's instructions.",
+    "sideEffects": [],
+    "warnings": [
+      "Change daily or when wet",
+      "Do not use if allergic to adhesive"
+    ],
+    "symptomTags": [
+      "cuts",
+      "wounds",
+      "plaster"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "omron-bp-monitor",
+    "brandName": "Omron M2 Blood Pressure Monitor",
+    "genericName": "Digital upper-arm BP monitor",
+    "strength": "Standard cuff",
+    "form": "device",
+    "packSize": "1 device",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 45000,
+    "stock": 12,
+    "lowStockThreshold": 3,
+    "expiryDate": "2030-12-31",
+    "manufacturer": "Omron Healthcare",
+    "uses": [
+      "Measuring blood pressure and pulse at home"
+    ],
+    "dosageGuide": "Use as described in the manufacturer's instructions.",
+    "sideEffects": [],
+    "warnings": [
+      "Readings do not replace a check by a health professional",
+      "Sit quietly for 5 minutes before measuring"
+    ],
+    "symptomTags": [
+      "blood pressure",
+      "hypertension",
+      "monitor"
+    ],
+    "alternativeIds": [],
+    "active": true,
+    "maxQtyPerOrder": 2
+  },
+  {
+    "id": "digital-thermometer",
+    "brandName": "Digital Thermometer",
+    "genericName": "Digital clinical thermometer",
+    "strength": "Flexible tip",
+    "form": "device",
+    "packSize": "1 device",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 3500,
+    "stock": 40,
+    "lowStockThreshold": 10,
+    "expiryDate": "2030-12-31",
+    "manufacturer": "Demo Medical",
+    "uses": [
+      "Measuring body temperature"
+    ],
+    "dosageGuide": "Use as described in the manufacturer's instructions.",
+    "sideEffects": [],
+    "warnings": [
+      "Clean the tip before and after use"
+    ],
+    "symptomTags": [
+      "fever",
+      "temperature"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "crepe-bandage",
+    "brandName": "Crepe Bandage",
+    "genericName": "Elastic crepe bandage",
+    "strength": "7.5 cm x 4.5 m",
+    "form": "device",
+    "packSize": "1 roll",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 1200,
+    "stock": 50,
+    "lowStockThreshold": 10,
+    "expiryDate": "2030-12-31",
+    "manufacturer": "Demo Medical",
+    "uses": [
+      "Support for sprains and strains",
+      "Holding dressings in place"
+    ],
+    "dosageGuide": "Use as described in the manufacturer's instructions.",
+    "sideEffects": [],
+    "warnings": [
+      "Do not wrap too tightly",
+      "Loosen if fingers or toes become cold, numb or blue"
+    ],
+    "symptomTags": [
+      "sprain",
+      "swelling",
+      "bandage"
+    ],
+    "alternativeIds": [],
+    "active": true
+  },
+  {
+    "id": "optrex-eye-drops",
+    "brandName": "Optrex Refreshing Eye Drops",
+    "genericName": "Witch hazel",
+    "strength": "10 ml",
+    "form": "drops",
+    "packSize": "10 ml bottle",
+    "categoryId": "first-aid",
+    "requiresPrescription": false,
+    "pricePesewas": 4000,
+    "stock": 30,
+    "lowStockThreshold": 10,
+    "expiryDate": "2027-09-30",
+    "manufacturer": "Reckitt",
+    "uses": [
+      "Soothes tired, dry or irritated eyes"
+    ],
+    "dosageGuide": "Adults and children 12 years and over: 1–2 drops in each eye as directed on the pack.",
+    "sideEffects": [
+      "Brief stinging"
+    ],
+    "warnings": [
+      "Do not use with contact lenses in",
+      "Discard 28 days after opening",
+      "See a doctor if eye pain or vision changes"
+    ],
+    "symptomTags": [
+      "eye irritation",
+      "dry eyes",
+      "red eyes"
+    ],
+    "alternativeIds": [],
+    "active": true
+  }
+]

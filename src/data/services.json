@@ -1,0 +1,8 @@
+[
+  { "id": "consult-general", "kind": "consultation", "name": "Pharmacist Consultation", "description": "A private chat with a pharmacist about symptoms, minor ailments or choosing the right over-the-counter product.", "durationMin": 20, "pricePesewas": 0, "icon": "Stethoscope" },
+  { "id": "consult-medication-review", "kind": "consultation", "name": "Medication Review", "description": "Bring all your medicines and we'll review how and when you take them, and check for duplicates.", "durationMin": 30, "pricePesewas": 3000, "icon": "ClipboardList" },
+  { "id": "bp-check", "kind": "health-check", "name": "Blood Pressure Check", "description": "A quick blood pressure reading with a digital monitor, plus a printed record for your doctor.", "durationMin": 15, "pricePesewas": 1000, "icon": "HeartPulse" },
+  { "id": "sugar-check", "kind": "health-check", "name": "Blood Sugar Test", "description": "A finger-prick blood glucose test. Fasting tests are best done first thing in the morning.", "durationMin": 15, "pricePesewas": 2000, "icon": "Droplet" },
+  { "id": "malaria-rdt", "kind": "health-check", "name": "Malaria Rapid Test (RDT)", "description": "A rapid diagnostic test for malaria with results in about 15 minutes.", "durationMin": 20, "pricePesewas": 3500, "icon": "Microscope" },
+  { "id": "bmi-check", "kind": "health-check", "name": "BMI & Weight Check", "description": "Height, weight and body-mass-index measurement with general healthy-weight tips.", "durationMin": 15, "pricePesewas": 0, "icon": "Scale" }
+]

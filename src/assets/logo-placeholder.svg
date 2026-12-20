@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Group 1 logo placeholder">
+  <!-- LOGO SLOT: replace this file with an approved logo. Do NOT use the official UPSA crest. -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0A1F4D" stroke="#E8B10E" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#E8B10E">G1</text>
+</svg>

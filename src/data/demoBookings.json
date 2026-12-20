@@ -1,0 +1,11 @@
+{
+  "_comment": "Seed input. dayOffset is relative to today (Accra); times avoid lunch and fit Sunday hours too.",
+  "bookings": [
+    { "seq": 1, "userId": "u-kwame", "serviceId": "bp-check", "dayOffset": -4, "time": "15:00", "mode": "in-store", "status": "COMPLETED" },
+    { "seq": 2, "userId": "u-ama", "serviceId": "malaria-rdt", "dayOffset": -2, "time": "16:00", "mode": "in-store", "status": "NO_SHOW" },
+    { "seq": 3, "userId": "u-ama", "serviceId": "consult-general", "dayOffset": 1, "time": "14:00", "mode": "phone", "status": "CONFIRMED", "notes": "Questions about a cough that won't go away" },
+    { "seq": 4, "userId": "u-kwame", "serviceId": "sugar-check", "dayOffset": 2, "time": "14:30", "mode": "in-store", "status": "BOOKED" },
+    { "seq": 5, "userId": "u-kwame", "serviceId": "consult-medication-review", "dayOffset": 3, "time": "16:30", "mode": "in-store", "status": "BOOKED", "notes": "Bringing my diabetes and BP medicines" },
+    { "seq": 6, "userId": "u-ama", "serviceId": "bmi-check", "dayOffset": 5, "time": "15:15", "mode": "in-store", "status": "BOOKED" }
+  ]
+}

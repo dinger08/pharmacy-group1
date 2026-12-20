@@ -1,0 +1,7 @@
+[
+  { "id": "east-legon", "name": "East Legon / Legon", "feePesewas": 1500, "etaText": "Same day" },
+  { "id": "madina-adenta", "name": "Madina / Adenta", "feePesewas": 2000, "etaText": "Same day" },
+  { "id": "accra-central-osu", "name": "Accra Central / Osu", "feePesewas": 2500, "etaText": "Same day" },
+  { "id": "spintex-tema", "name": "Spintex / Tema", "feePesewas": 3500, "etaText": "Next day" },
+  { "id": "kasoa-weija", "name": "Kasoa / Weija", "feePesewas": 4000, "etaText": "Next day" }
+]
